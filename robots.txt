@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lavaoverjava.github.io/AskieAI-public/sitemap.xml

@@ -1,0 +1,36 @@
+{
+  "name": "Askie AI",
+  "short_name": "Askie",
+  "description": "A friendly, privacy-first AI chat assistant. Bring your own OpenRouter API key — chats and settings stay in your browser, there is no backend.",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "theme_color": "#2e89ff",
+  "background_color": "#f7f9fc",
+  "icons": [
+    {
+      "src": "web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
